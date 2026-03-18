@@ -1,5 +1,5 @@
 # Photo Journal
-
+live demo https://shivduttdhadwal.github.io/photo-journal/
 A beginner-friendly photo journal website built with React. Users can add a memory with a title, location, date, story, and photo. Photos can be added either from a URL or from a local file on the computer.
 
 ## Features
