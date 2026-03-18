@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/photo-journal/static/css/main.64bc0e52.css",
+    "main.js": "/photo-journal/static/js/main.474b2c4c.js",
+    "index.html": "/photo-journal/index.html",
+    "main.64bc0e52.css.map": "/photo-journal/static/css/main.64bc0e52.css.map",
+    "main.474b2c4c.js.map": "/photo-journal/static/js/main.474b2c4c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.64bc0e52.css",
+    "static/js/main.474b2c4c.js"
+  ]
+}
